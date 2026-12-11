@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
   <!-- Primary SEO -->
   <title>Respite Care for Family Caregivers in South Orange County | Ever Kind Home Care</title>
@@ -78,407 +78,491 @@
     ]
   }
   </script>
-
-  <style>
-    :root {
-      --brand: #0f766e;
-      --brand-dark: #115e59;
-      --text: #1f2937;
-      --heading: #0f172a;
-      --muted: #475569;
-      --soft: #f8fafc;
-      --line: #e2e8f0;
-      --white: #ffffff;
-      --shadow: 0 8px 24px rgba(0,0,0,0.08);
-      --radius: 20px;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      color: var(--text);
-      background: var(--soft);
-      line-height: 1.6;
-    }
-
-    img { max-width: 100%; display: block; }
-    a { color: inherit; }
-
-    .top-bar {
-      background: var(--brand-dark);
-      color: white;
-      text-align: center;
-      padding: 8px 5%;
-      font-size: 15px;
-      font-weight: 700;
-    }
-    .top-bar a { color: white; text-decoration: underline; }
-
-    header {
-      background: white;
-      padding: 8px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
-
-    .logo img { height: 95px; width: auto; }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: var(--text);
-      font-weight: bold;
-      font-size: 15px;
-    }
-
-    nav a:hover { color: var(--brand); }
-
-    .nav-phone {
-      background: var(--brand);
-      color: white !important;
-      padding: 11px 18px;
-      border-radius: 999px;
-    }
-
-    .hero {
-      min-height: 500px;
-      position: relative;
-      color: white;
-      display: flex;
-      align-items: center;
-      padding: 0 8%;
-      overflow: hidden;
-      background-image:
-        linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
-        url("/hero-bg.jpg");
-      background-size: 100% auto;
-      background-repeat: no-repeat;
-      background-position: center center;
-      background-color: #0f172a;
-    }
-
-    .hero-content { position: relative; z-index: 2; max-width: 830px; }
-
-    .eyebrow {
-      display: inline-block;
-      background: rgba(255,255,255,.14);
-      border: 1px solid rgba(255,255,255,.25);
-      padding: 8px 14px;
-      border-radius: 999px;
-      font-weight: 700;
-      margin-bottom: 18px;
-    }
-
-    .hero h1 {
-      font-size: clamp(36px, 5vw, 58px);
-      line-height: 1.08;
-      margin: 0 0 20px;
-    }
-
-    .hero p { font-size: 20px; max-width: 760px; margin: 0 0 26px; }
-
-    .button-row {
-      display: flex;
-      gap: 15px;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 15px 28px;
-      background: var(--brand);
-      color: white;
-      text-decoration: none;
-      border-radius: 999px;
-      font-weight: bold;
-      box-shadow: 0 10px 20px rgba(0,0,0,0.18);
-      border: none;
-      cursor: pointer;
-      font-size: 16px;
-    }
-
-    .button:hover { background: var(--brand-dark); }
-
-    .button.secondary { background: white; color: var(--brand); }
-    .button.secondary:hover { background: #ecfeff; }
-
-    .trust-line { margin-top: 24px; font-size: 17px; font-weight: bold; }
-
-    /* Breadcrumb */
-    .breadcrumb {
-      background: white;
-      padding: 12px 8%;
-      font-size: 14px;
-      color: var(--muted);
-      border-bottom: 1px solid var(--line);
-    }
-    .breadcrumb a { color: var(--brand); text-decoration: none; }
-    .breadcrumb a:hover { text-decoration: underline; }
-
-    section { padding: 80px 8%; text-align: center; }
-    .white { background: white; }
-    .soft { background: var(--soft); }
-
-    h2 {
-      font-size: clamp(28px, 4vw, 40px);
-      color: var(--heading);
-      margin: 0 0 12px;
-      line-height: 1.18;
-    }
-
-    .section-subtitle {
-      max-width: 800px;
-      margin: 0 auto;
-      font-size: 18px;
-      color: var(--muted);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
-      gap: 24px;
-      margin-top: 38px;
-    }
-
-    .card {
-      background: white;
-      padding: 30px;
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      border: 1px solid var(--line);
-      text-align: left;
-    }
-
-    .card h3 { color: var(--brand); margin-top: 0; font-size: 22px; }
-    .card p:last-child { margin-bottom: 0; }
-
-    .icon { font-size: 52px; margin-bottom: 18px; color: var(--brand); }
-
-    .about-wrap {
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      gap: 40px;
-      align-items: center;
-      text-align: left;
-    }
-
-    .about-text p { font-size: 18px; color: #334155; }
-
-    .trust-box {
-      background: #ecfeff;
-      border-left: 5px solid var(--brand);
-      padding: 24px;
-      border-radius: 14px;
-      margin-top: 25px;
-    }
-
-    .city-highlight {
-      background: linear-gradient(120deg, var(--brand), var(--brand-dark));
-      color: white;
-      border-radius: 28px;
-      padding: 55px 35px;
-      max-width: 1050px;
-      margin: auto;
-    }
-
-    .city-highlight h2 { color: white; }
-    .city-highlight p { font-size: 18px; opacity: 0.92; margin-bottom: 28px; }
-
-    .review { font-size: 17px; font-style: italic; color: #334155; }
-    .review-name { margin-top: 20px; font-weight: bold; color: var(--brand); font-style: normal; }
-
-    .faq {
-      max-width: 950px;
-      margin: 38px auto 0;
-      text-align: left;
-    }
-
-    details {
-      background: white;
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 18px 22px;
-      margin-bottom: 14px;
-      box-shadow: 0 4px 14px rgba(0,0,0,0.05);
-    }
-
-    summary { cursor: pointer; font-weight: 800; color: var(--heading); }
-
-    .contact-wrap {
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      gap: 40px;
-      align-items: start;
-      text-align: left;
-      margin-top: 40px;
-    }
-
-    .contact-box {
-      background: white;
-      color: var(--text);
-      padding: 36px;
-      border-radius: 22px;
-      box-shadow: var(--shadow);
-      text-align: left;
-      border: 1px solid var(--line);
-    }
-
-    .contact-box a { color: var(--brand); font-weight: bold; }
-
-    .form { display: grid; gap: 14px; }
-    .form label { font-weight: 700; color: var(--heading); }
-
-    .form input,
-    .form textarea {
-      width: 100%;
-      padding: 13px 14px;
-      border: 1px solid #cbd5e1;
-      border-radius: 12px;
-      font: inherit;
-    }
-
-    .form textarea { min-height: 110px; resize: vertical; }
-
-    .small-note { font-size: 14px; color: #64748b; margin-top: 14px; }
-
-    /* Also serves section */
-    .also-serves {
-      background: var(--soft);
-      padding: 50px 8%;
-      text-align: center;
-    }
-
-    .also-serves h2 { font-size: 24px; margin-bottom: 16px; }
-
-    .city-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      justify-content: center;
-      margin-top: 18px;
-    }
-
-    .city-links a {
-      background: white;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      padding: 8px 18px;
-      font-size: 15px;
-      font-weight: bold;
-      text-decoration: none;
-      color: var(--brand);
-      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-    }
-
-    .city-links a:hover { background: #ecfeff; }
-
-    footer {
-      background: var(--heading);
-      color: white;
-      text-align: center;
-      padding: 30px 8%;
-    }
-
-    footer a { color: white; font-weight: bold; }
-
-    .mobile-sticky-call { display: none; }
-
-    @media (max-width: 900px) {
-      header { display: block; text-align: center; padding: 8px 5%; }
-      .logo img { height: 82px; margin: auto; }
-      nav { justify-content: center; gap: 12px; margin-top: 8px; }
-      nav a { font-size: 14px; }
-      .nav-phone { display: none; }
-      .hero { min-height: 580px; text-align: center; padding: 70px 6%; }
-      .button-row { justify-content: center; }
-      .about-wrap, .contact-wrap { grid-template-columns: 1fr; }
-      section { padding: 60px 6%; }
-      .mobile-sticky-call {
-        display: block;
-        position: fixed;
-        left: 16px; right: 16px; bottom: 16px;
-        z-index: 50;
-        text-align: center;
-        background: var(--brand);
-        color: white;
-        padding: 14px;
-        border-radius: 999px;
-        text-decoration: none;
-        font-weight: 800;
-        box-shadow: 0 10px 25px rgba(0,0,0,.24);
-      }
-      footer { padding-bottom: 85px; }
-    }
-  </style>
   <!-- Meta Pixel + Conversions API -->
   <script src="/meta.js" defer></script>
-</head>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;1,800&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap">
+
+<style>
+img{max-width:100%}[hidden]{display:none!important}body{margin:0}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+/* Layout: airy split hero on a teal-to-sage wash (from the logo's heart), then alternating white / mist bands; serif italic only for the brand's "always home" voice */
+:root{
+  --bg:#FBFCFA;
+  --surface:#FFFFFF;
+  --mist:#EDF4F3;
+  --wash:#F2F6EC;
+  --line:#DCE6E4;
+  --ink:#15334A;
+  --muted:#4E6474;
+  --blue:#1E5A80;
+  --blue-deep:#174A6A;
+  --teal:#2E8A92;
+  --sage:#8FAE72;
+  --sage-ink:#55753C;
+  --taupe:#B8AC8E;
+  --on-blue:#FFFFFF;
+  --brand-navy:#153254;
+  --brand-green:#5E9E61;
+  --shadow:0 18px 40px -22px rgba(21,51,74,.35);
+  --f-display:"Outfit",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-body:"Figtree",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-voice:"Newsreader",Georgia,"Times New Roman",serif;
+  --r-lg:28px; --r-md:18px; --r-sm:12px;
+  --wrap:1180px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0E1A21;--surface:#14242D;--mist:#132A31;--wash:#18291F;--line:#24404A;
+  --ink:#E5EEF1;--muted:#A3B6C0;--blue:#7DB4D6;--blue-deep:#9CC8E3;--teal:#6CC2C6;
+  --sage:#A6C78A;--sage-ink:#B3D398;--taupe:#C9BE9F;--on-blue:#0E1A21;--brand-navy:#DCE8F5;--brand-green:#9ED19F;
+  --shadow:0 18px 40px -22px rgba(0,0,0,.7);color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E1A21;--surface:#14242D;--mist:#132A31;--wash:#18291F;--line:#24404A;
+  --ink:#E5EEF1;--muted:#A3B6C0;--blue:#7DB4D6;--blue-deep:#9CC8E3;--teal:#6CC2C6;
+  --sage:#A6C78A;--sage-ink:#B3D398;--taupe:#C9BE9F;--on-blue:#0E1A21;--brand-navy:#DCE8F5;--brand-green:#9ED19F;
+  --shadow:0 18px 40px -22px rgba(0,0,0,.7);color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--surface)}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+.voice{font-family:var(--f-voice);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--teal)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.ico{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:8px}
+
+/* buttons */
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 16px/1 var(--f-display);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.btn .ico{width:19px;height:19px}
+.btn-primary{background:var(--blue);color:var(--on-blue);box-shadow:0 10px 24px -12px var(--blue)}
+.btn-primary:hover{background:var(--blue-deep);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--blue);border-color:color-mix(in srgb,var(--blue) 35%,transparent)}
+.btn-ghost:hover{background:color-mix(in srgb,var(--blue) 8%,transparent)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 var(--f-display);text-transform:uppercase;letter-spacing:.14em;color:var(--sage-ink)}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--sage);border-radius:2px}
+
+/* header */
+header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:28px;min-height:80px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.brand img{width:62px;height:auto;display:block}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand img{background:#EAF2F0;border-radius:14px;padding:4px}}
+:root[data-theme="dark"] .brand img{background:#EAF2F0;border-radius:14px;padding:4px}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.brand-text b{font:italic 800 24px/1 var(--f-body);color:var(--brand-navy);letter-spacing:-.01em}
+.brand-text small{font:600 11px/1 var(--f-display);color:var(--brand-green);letter-spacing:.3em;margin-top:6px}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{white-space:nowrap;text-decoration:none;font:500 15.5px/1 var(--f-display);color:var(--ink);padding:12px 12px;border-radius:999px;transition:background .2s}
+.links a:hover{background:var(--mist)}
+.nav-cta{display:flex;align-items:center;gap:16px}
+.nav-phone{display:flex;align-items:center;gap:8px;text-decoration:none;font:600 16px/1 var(--f-display);color:var(--blue);white-space:nowrap}
+.nav-phone .ico{width:18px;height:18px}
+.menu-btn{display:none;margin-left:auto;width:48px;height:48px;border-radius:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
+.mobile-menu{border-top:1px solid var(--line);padding-block:12px 20px}
+.mobile-menu a{display:block;padding:14px 4px;font:500 18px/1.2 var(--f-display);text-decoration:none;border-bottom:1px solid var(--line)}
+.mobile-menu .btn{margin-top:16px;width:100%}
+@media (max-width:1240px){.links{display:none}.nav-cta{margin-left:auto}}
+@media (max-width:720px){.nav-cta{display:none}.menu-btn{display:inline-flex}.nav{min-height:70px}.brand img{width:52px}.brand-text b{font-size:20px}}
+
+/* hero */
+.hero{padding-block:28px 24px}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:20px}
+.hero-copy{position:relative;overflow:hidden;border-radius:var(--r-lg);padding:56px 52px 44px;background:
+  radial-gradient(120% 90% at 0% 0%,color-mix(in srgb,var(--teal) 16%,transparent),transparent 60%),
+  radial-gradient(90% 80% at 100% 100%,color-mix(in srgb,var(--sage) 24%,transparent),transparent 60%),var(--wash);display:flex;flex-direction:column;gap:26px;min-width:0}
+.badge{margin:0;letter-spacing:0;line-height:1.2;font-weight:600;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font:500 14px/1.2 var(--f-display);color:var(--ink)}
+.badge i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--sage);color:#fff;font-style:normal}
+.badge i .ico{width:16px;height:16px;stroke-width:2.4}
+.hero .display{margin:0;font-family:var(--f-display);line-height:1.08;text-wrap:balance;font-size:clamp(40px,5.4vw,68px);font-weight:500;letter-spacing:-.035em;color:var(--ink)}
+.hero .display .voice{font-size:1.06em;color:var(--teal)}
+.lede{font-size:18.5px;color:var(--muted);max-width:52ch}
+.finder{display:flex;flex-direction:column;gap:10px;max-width:500px}
+.finder label{font:600 14px/1 var(--f-display);color:var(--ink)}
+.finder-row{display:flex;gap:6px;padding:6px;background:var(--surface);border:1px solid var(--line);border-radius:999px;box-shadow:var(--shadow)}
+.finder-row input{flex:1;min-width:0;border:0;background:transparent;padding:0 18px;font:500 16px var(--f-body);color:var(--ink);height:50px}
+.finder-row input:focus{outline:none}
+.finder-row:focus-within{border-color:var(--teal)}
+.finder-row .btn{min-height:50px;padding:0 20px}
+.finder-out{min-height:24px;font-size:15px;color:var(--muted)}
+.finder-out.ok{color:var(--sage-ink);font-weight:600}
+.finder-out.maybe{color:var(--blue);font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+
+.hero-art{position:relative;border-radius:var(--r-lg);overflow:hidden;background:linear-gradient(170deg,#DCEDEF 0%,#E8F0E2 100%);min-height:520px}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 45%}
+.float{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);font:500 14px/1.25 var(--f-display);color:var(--ink)}
+.float b{display:block;font-weight:600;font-size:15px}
+.float span{color:var(--muted);font-size:13px}
+.float .dot{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--mist);color:var(--teal)}
+.f1{left:22px;top:22px}
+.f2{right:22px;bottom:22px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero-art{background:linear-gradient(170deg,#1A3640 0%,#1D3328 100%)}}
+:root[data-theme="dark"] .hero-art{background:linear-gradient(170deg,#1A3640 0%,#1D3328 100%)}
+
+/* trust strip */
+.trust{padding-block:28px 64px}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust-item{padding:28px 24px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.trust-item+.trust-item{border-left:1px solid var(--line)}
+.trust-item small{font:500 14px/1.2 var(--f-display);color:var(--muted)}
+.trust-item strong{font:600 clamp(24px,2.5vw,32px)/1.1 var(--f-display);letter-spacing:-.03em;color:var(--ink);font-variant-numeric:tabular-nums}
+.trust-item strong em{font-style:normal;color:var(--teal)}
+.trust-item p{font-size:14.5px;color:var(--muted)}
+
+/* sections */
+section.band{padding-block:80px}
+.band.mist{background:var(--mist)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:32px 56px;margin-bottom:40px}
+.head>p{flex:0 1 420px}
+.head>div{display:flex;flex-direction:column;gap:16px;max-width:640px;flex:1 1 auto;min-width:0}
+.head h2,.h2{font-size:clamp(34px,4.2vw,52px);font-weight:500;letter-spacing:-.03em}
+.head p{color:var(--muted);font-size:18px;max-width:46ch}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:24px;display:grid;grid-template-columns:48px 1fr;align-items:center;align-content:start;gap:12px 16px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
+.svc:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--teal) 40%,var(--line))}
+.svc-ico{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:var(--mist);color:var(--blue)}
+.svc:nth-child(even) .svc-ico{background:var(--wash);color:var(--sage-ink)}
+.svc-ico .ico{width:24px;height:24px}
+.svc h3{font-size:21px;font-weight:600}
+.svc p{color:var(--muted);font-size:16px;grid-column:1/-1}
+.svc-note{margin-top:20px;font-size:15px;color:var(--muted);display:flex;gap:10px;align-items:flex-start}
+.svc-note .ico{color:var(--teal);width:20px;height:20px;margin-top:3px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{position:relative;padding:32px 28px;border-radius:var(--r-md);background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.step-n{font:500 15px/1 var(--f-display);color:var(--teal);letter-spacing:.06em;display:flex;align-items:center;gap:12px}
+.step-n::after{content:"";flex:1;height:1px;background:var(--line)}
+.step h3{font-size:24px}
+.step p{color:var(--muted);font-size:16px}
+.step a{color:var(--blue);font-weight:600;text-decoration:none}
+
+/* about */
+.about{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+.promise{position:relative;border-radius:var(--r-lg);padding:56px 48px;background:var(--blue);color:#fff;overflow:hidden;min-width:0}
+.promise::after{content:"";position:absolute;right:-60px;bottom:-60px;width:260px;height:240px;background:url("/ek-icon.png") center/contain no-repeat;opacity:.12;filter:brightness(4) saturate(0)}
+.promise .eyebrow{color:#CFE3C0}
+.promise .eyebrow::before{background:#CFE3C0}
+.promise blockquote{margin:22px 0 0;font:400 clamp(26px,2.8vw,34px)/1.3 var(--f-voice);font-style:italic;letter-spacing:-.01em;position:relative;z-index:1}
+.promise figcaption{margin-top:26px;font:500 15px/1.4 var(--f-display);color:#D6E6F0;position:relative;z-index:1}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .promise{background:#173B52}}
+:root[data-theme="dark"] .promise{background:#173B52}
+.about-copy{display:flex;flex-direction:column;gap:22px;min-width:0}
+.about-copy p{color:var(--muted);font-size:18px;max-width:58ch}
+.checks{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500;font-size:16.5px}
+.checks li i{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--wash);color:var(--sage-ink);margin-top:1px}
+.checks li i .ico{width:15px;height:15px;stroke-width:2.6}
+
+/* areas */
+.areas{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:stretch}
+.area-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:40px;display:flex;flex-direction:column;gap:24px;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:var(--mist);font:500 15.5px/1 var(--f-display);color:var(--ink)}
+.chips li a{display:inline-flex;align-items:center;gap:8px;color:inherit;text-decoration:none}
+.chips li:has(a):hover{background:color-mix(in srgb,var(--teal) 16%,var(--mist))}
+.chips li .ico{width:16px;height:16px;color:var(--teal)}
+.chips li.more{background:transparent;border:1px dashed var(--line);color:var(--muted)}
+.area-side{border-radius:var(--r-lg);padding:40px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;background:
+  radial-gradient(100% 80% at 100% 0%,color-mix(in srgb,var(--sage) 26%,transparent),transparent 60%),var(--wash);min-width:0}
+.area-side h3{font-size:28px;font-weight:500}
+.area-side p{color:var(--muted)}
+.big-phone{font:600 clamp(30px,3.4vw,40px)/1 var(--f-display);color:var(--blue);text-decoration:none;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:32px 30px;display:flex;flex-direction:column;gap:22px;min-width:0}
+.review .q{font:500 64px/.6 var(--f-voice);color:var(--sage);height:26px}
+.review blockquote{margin:0;font-size:17.5px;line-height:1.6;color:var(--ink);flex:1}
+.review figcaption{display:flex;align-items:center;gap:12px;font:600 16px/1.2 var(--f-display);padding-top:20px;border-top:1px solid var(--line)}
+.review figcaption i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--mist);color:var(--blue);font-style:normal;font-weight:600}
+.review figcaption span{display:block;font:500 13px/1.3 var(--f-body);color:var(--muted)}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.faq-grid .head{margin:0}
+.faq{display:flex;flex-direction:column;gap:12px;min-width:0}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);transition:border-color .2s}
+.faq details[open]{border-color:color-mix(in srgb,var(--teal) 45%,var(--line))}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 26px;font:600 18.5px/1.35 var(--f-display)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pm{flex:none;width:34px;height:34px;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--blue);transition:transform .25s}
+.faq details[open] .pm{transform:rotate(45deg)}
+.faq details p{padding:0 26px 24px;color:var(--muted);max-width:62ch}
+.faq details p a{color:var(--blue);font-weight:600}
+
+/* contact */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px}
+.contact-info{border-radius:var(--r-lg);padding:48px 44px;background:var(--blue);color:#fff;display:flex;flex-direction:column;gap:28px;min-width:0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .contact-info{background:#173B52}}
+:root[data-theme="dark"] .contact-info{background:#173B52}
+.contact-info h2{font-size:clamp(34px,3.8vw,46px);font-weight:500}
+.contact-info h2 .voice{color:#CFE3C0}
+.contact-info>p{color:#D6E6F0;font-size:18px}
+.cinfo{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:18px}
+.cinfo li{display:flex;gap:16px;align-items:center}
+.cinfo li i{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.12)}
+.cinfo small{display:block;font:500 13px/1.2 var(--f-display);color:#BFD5E3;letter-spacing:.06em;text-transform:uppercase}
+.cinfo a,.cinfo span{font:600 18px/1.3 var(--f-display);color:#fff;text-decoration:none;word-break:break-word}
+.license{margin-top:auto;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);font-size:14.5px;color:#D6E6F0;display:flex;gap:10px;align-items:center}
+.form-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:44px;min-width:0}
+.form-card h3{font-size:28px;font-weight:500}
+.form-card>p{color:var(--muted);margin-top:8px}
+form.care{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font:600 14.5px/1 var(--f-display)}
+.field label span{font-weight:400;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;font:500 16px var(--f-body);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;min-height:52px;transition:border-color .2s,box-shadow .2s}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 4px color-mix(in srgb,var(--teal) 18%,transparent)}
+.field .err{font-size:13.5px;color:#B3412E;min-height:0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .field .err{color:#F09A86}}
+:root[data-theme="dark"] .field .err{color:#F09A86}
+.form-foot{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.form-foot small{color:var(--muted);font-size:14px;max-width:34ch}
+.sent{margin-top:28px;padding:28px;border-radius:var(--r-md);background:var(--wash);display:flex;gap:16px;align-items:flex-start}
+.sent i{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--sage);color:#fff}
+.sent b{font:600 19px/1.3 var(--f-display);display:block;margin-bottom:4px}
+.sent p{color:var(--muted)}
+
+/* footer */
+footer{padding-block:64px 40px;border-top:1px solid var(--line)}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}
+.foot p{color:var(--muted);font-size:15.5px;max-width:40ch;margin-top:18px}
+.foot h4{margin:0 0 14px;font:600 14px/1 var(--f-display);text-transform:uppercase;letter-spacing:.12em;color:var(--sage-ink)}
+.foot ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.foot ul a{text-decoration:none;color:var(--ink)}
+.foot ul a:hover{color:var(--teal)}
+.legal{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.tagline{font:italic 400 19px/1.4 var(--f-voice);color:var(--teal);margin-top:14px}
+
+/* mobile call bar */
+.callbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px max(14px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);gap:10px}
+.callbar .btn{flex:1;min-height:48px;padding:0 12px;font-size:15px}
+
+/* responsive */
+@media (max-width:980px){
+  .head{flex-direction:column;align-items:flex-start;gap:16px}
+  .head>p{flex:none}
+  .hero-grid,.about,.areas,.faq-grid,.contact{grid-template-columns:1fr}
+  .hero-art{min-height:420px}
+  .services,.reviews{grid-template-columns:1fr 1fr}
+  .trust-grid{grid-template-columns:1fr 1fr}
+  .trust-item:nth-child(3){border-left:0}
+  .trust-item:nth-child(n+3){border-top:1px solid var(--line)}
+  .faq-grid{gap:32px}
+  .foot{grid-template-columns:1fr 1fr}
+  .foot>div:first-child{grid-column:1/-1}
+}
+@media (max-width:720px){
+  body{font-size:16px;padding-bottom:76px}
+  .callbar{display:flex}
+  section.band{padding-block:68px}
+  .hero{padding-block:14px 8px}
+  .hero-copy{padding:36px 24px 30px;gap:22px}
+  .hero-art{min-height:340px}
+  .f1{left:14px;top:auto;bottom:14px}.f2{display:none}
+  .services,.reviews,.steps,.checks{grid-template-columns:1fr}
+  .promise,.area-card,.area-side,.contact-info,.form-card{padding:32px 24px}
+  form.care{grid-template-columns:1fr}
+  .head{margin-bottom:28px;flex-direction:column;align-items:flex-start;gap:16px}
+  .head>p{flex:none}
+  .trust{padding-block:16px 40px}
+  .trust-item{padding:22px 16px}
+  .foot{grid-template-columns:1fr}
+  .finder-row .btn span{display:none}
+  .finder-row .btn{width:50px;padding:0}
+}
+@media (max-width:400px){.trust-grid{grid-template-columns:1fr}.trust-item+.trust-item{border-left:0;border-top:1px solid var(--line)}}
+
+/* load-in */
+@keyframes rise{from{transform:translateY(14px);opacity:.001}to{transform:none;opacity:1}}
+.hero-copy>*{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero-copy>*:nth-child(2){animation-delay:.06s}.hero-copy>*:nth-child(3){animation-delay:.12s}.hero-copy>*:nth-child(4){animation-delay:.18s}.hero-copy>*:nth-child(5){animation-delay:.24s}
+.float{animation:rise .8s .35s cubic-bezier(.2,.7,.2,1) both}
+.f2{animation-delay:.5s}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+</style>
+<style>
+/* inner pages: same tokens and components as the homepage */
+.crumbs{font:500 14px/1.4 var(--f-display);color:var(--muted);padding-top:18px}
+.crumbs a{color:var(--blue);text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.sub-hero{padding-block:18px 24px}
+.sub-hero .hero-copy{gap:22px}
+.sub-hero h1{font-family:var(--f-display);font-size:clamp(36px,4.6vw,58px);font-weight:500;letter-spacing:-.035em;line-height:1.08;color:var(--ink)}
+.sub-hero .badge{font-weight:500}
+.sub-hero .hero-art{min-height:460px}
+.trust-line{display:flex;flex-wrap:wrap;gap:8px 18px;font:500 14.5px/1.4 var(--f-display);color:var(--sage-ink)}
+.trust-line span{display:inline-flex;align-items:center;gap:6px}
+.trust-line .ico{width:16px;height:16px;stroke-width:2.4}
+main.sub section.white,main.sub section.soft{padding-block:72px}
+main.sub section.soft{background:var(--mist)}
+main.sub section.white{background:var(--bg)}
+main.sub section.white>*,main.sub section.soft>*{max-width:var(--wrap);margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+main.sub section>h2{font-size:clamp(30px,3.6vw,44px);font-weight:500;letter-spacing:-.03em;margin-bottom:14px}
+main.sub .section-subtitle{color:var(--muted);font-size:18px;max-width:64ch;margin-bottom:32px}
+main.sub .section-subtitle a,main.sub .about-text a,main.sub .card a,main.sub .faq a{color:var(--blue);font-weight:600}
+main.sub .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+main.sub .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:26px;display:flex;flex-direction:column;gap:10px;min-width:0;transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
+main.sub .grid .card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--teal) 40%,var(--line))}
+main.sub .card h3{font-size:21px;font-weight:600}
+main.sub .card p{color:var(--muted);font-size:16px}
+main.sub .icon{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:var(--mist);color:var(--blue);font-size:20px;margin-bottom:4px}
+main.sub .grid .card:nth-child(even) .icon{background:var(--wash);color:var(--sage-ink)}
+main.sub section.soft .icon{background:var(--surface)}
+main.sub .about-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+main.sub .about-text{display:flex;flex-direction:column;gap:18px;min-width:0}
+main.sub .about-text h2{font-size:clamp(30px,3.6vw,44px);font-weight:500;letter-spacing:-.03em}
+main.sub .about-text p{color:var(--muted);font-size:18px;max-width:60ch}
+main.sub .about-wrap>.card{padding:32px;border-radius:var(--r-lg);background:radial-gradient(100% 80% at 100% 0%,color-mix(in srgb,var(--sage) 22%,transparent),transparent 60%),var(--wash);border-color:transparent}
+main.sub .about-wrap>.card h3{font-size:24px;font-weight:500;margin-bottom:6px}
+main.sub .about-wrap>.card p{color:var(--ink);font-weight:500;font-size:16.5px}
+main.sub .trust-box{padding:20px 22px;border-radius:var(--r-md);background:var(--mist);border-left:4px solid var(--teal);color:var(--ink);font-size:16px}
+main.sub section.soft .trust-box{background:var(--surface)}
+main.sub .city-highlight{max-width:var(--wrap);margin-inline:auto;border-radius:var(--r-lg);padding:56px 48px!important;background:var(--blue);color:#fff;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px;position:relative;overflow:hidden}
+main.sub .city-highlight::after{content:"";position:absolute;right:-60px;bottom:-60px;width:260px;height:240px;background:url("/ek-icon.png") center/contain no-repeat;opacity:.12;filter:brightness(4) saturate(0)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) main.sub .city-highlight{background:#173B52}}
+:root[data-theme="dark"] main.sub .city-highlight{background:#173B52}
+main.sub .city-highlight h2{font-size:clamp(28px,3.4vw,42px);font-weight:500;position:relative;z-index:1}
+main.sub .city-highlight p{color:#D6E6F0;font-size:18px;max-width:60ch;position:relative;z-index:1}
+main.sub .city-highlight .btn{position:relative;z-index:1}
+main.sub .city-highlight .btn-primary{background:#fff;color:var(--brand-navy,#153254);box-shadow:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) main.sub .city-highlight .btn-primary{color:#153254}}
+main.sub .city-highlight .btn-ghost{color:#fff;border-color:rgba(255,255,255,.45)}
+main.sub .button-row{display:flex;flex-wrap:wrap;gap:12px}
+main.sub .card .review{color:var(--ink);font-size:17px;line-height:1.6;flex:1}
+main.sub .card .review::before{content:"\201C";display:block;font:500 56px/.6 var(--f-voice);color:var(--sage);height:24px}
+main.sub .card .review-name{font:600 16px/1.2 var(--f-display);color:var(--ink);padding-top:16px;border-top:1px solid var(--line);margin-top:6px}
+main.sub .faq{max-width:860px}
+main.sub .faq summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--blue);font:500 22px/1 var(--f-display);transition:transform .25s}
+main.sub .faq details[open] summary::after{transform:rotate(45deg)}
+main.sub section.soft .faq summary::after{background:var(--bg)}
+main.sub .contact-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px}
+main.sub .contact-box{border-radius:var(--r-lg);padding:44px;min-width:0;display:flex;flex-direction:column;gap:14px}
+main.sub .contact-box:first-child{background:var(--blue);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) main.sub .contact-box:first-child{background:#173B52}}
+:root[data-theme="dark"] main.sub .contact-box:first-child{background:#173B52}
+main.sub .contact-box:first-child h2{font-size:clamp(30px,3.4vw,40px);font-weight:500}
+main.sub .contact-box:first-child p{color:#D6E6F0}
+main.sub .contact-box:first-child a{color:#fff}
+main.sub .contact-box:first-child strong{color:#fff}
+main.sub .contact-box:first-child .btn-primary{background:#fff;color:#153254;box-shadow:none;align-self:flex-start}
+main.sub .contact-box:last-child{background:var(--surface);border:1px solid var(--line)}
+main.sub .contact-box:last-child h2{font-size:28px;font-weight:500}
+main.sub .contact-box:last-child>p{color:var(--muted)}
+main.sub .form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
+main.sub .form>div{display:flex;flex-direction:column;gap:8px;min-width:0}
+main.sub .form>div:has(textarea){grid-column:1/-1}
+main.sub .form label{font:600 14.5px/1 var(--f-display)}
+main.sub .form input,main.sub .form textarea,main.sub .form select{width:100%;font:500 16px var(--f-body);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;min-height:52px}
+main.sub .form textarea{min-height:120px;resize:vertical}
+main.sub .form input:focus,main.sub .form textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 4px color-mix(in srgb,var(--teal) 18%,transparent)}
+main.sub .form button{grid-column:1/-1;justify-self:start}
+main.sub .also-serves{text-align:center}
+main.sub .also-serves h2{font-size:clamp(26px,3vw,36px);font-weight:500;margin-bottom:10px}
+main.sub .city-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
+main.sub .city-links a{display:inline-flex;align-items:center;padding:10px 16px;border-radius:999px;background:var(--mist);font:500 15.5px/1 var(--f-display);color:var(--ink);text-decoration:none}
+main.sub .city-links a:hover{background:color-mix(in srgb,var(--teal) 16%,var(--mist))}
+main.sub section.also-serves{padding-block:64px;border-top:1px solid var(--line)}
+/* privacy / plain document pages */
+main.doc{max-width:860px;margin:0 auto;padding:48px 20px 80px}
+main.doc h1{font-size:clamp(36px,4.4vw,52px);font-weight:500;margin-bottom:10px}
+main.doc h2{font-size:26px;font-weight:600;margin:36px 0 12px}
+main.doc p,main.doc li{color:var(--muted);font-size:17px}
+main.doc p{margin:0 0 12px}
+main.doc ul{padding-left:22px;margin:0 0 12px}
+main.doc a{color:var(--blue);font-weight:600}
+main.doc .note{padding:18px 20px;border-radius:var(--r-md);background:var(--mist);border-left:4px solid var(--teal);color:var(--ink)}
+main.doc .updated{font-size:14px}
+@media (max-width:980px){main.sub .grid{grid-template-columns:1fr 1fr}main.sub .about-wrap,main.sub .contact-wrap{grid-template-columns:1fr}}
+@media (max-width:720px){main.sub .grid,main.sub .form{grid-template-columns:1fr}main.sub section.white,main.sub section.soft{padding-block:56px}main.sub .city-highlight,main.sub .contact-box{padding:32px 24px!important}.sub-hero .hero-art{min-height:300px}}
+</style>
+</head>
 <body>
 
-  <div class="top-bar">
-    Call Ever Kind Home Care today: <a href="tel:9493913041">(949) 391-3041</a>
-  </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+  </defs>
+</svg>
 
-  <header>
-    <div class="logo">
-      <a href="/" aria-label="Ever Kind Home Care homepage">
-        <img src="ek-logo-may18.png?v=2" alt="Ever Kind Home Care Logo" />
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="/" aria-label="Ever Kind Home Care, home">
+        <img src="/ek-icon.png" alt="" width="62" height="44">
+        <span class="brand-text"><b>Ever Kind</b><small>HOME CARE</small></span>
       </a>
-    </div>
-    <nav aria-label="Main navigation">
+      <div class="links">
+        <a href="/#services">Services</a>
+        <a href="/#how">How It Works</a>
+        <a href="/#areas">Service Areas</a>
+        <a href="/#about">About</a>
+        <a href="/#reviews">Reviews</a>
+        <a href="/#faq">FAQ</a>
+      </div>
+      <div class="nav-cta">
+        <a class="nav-phone" href="tel:9493913041"><svg class="ico"><use href="#i-phone"/></svg>(949) 391-3041</a>
+        <a class="btn btn-primary" href="/#contact">Request Care Info</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><svg class="ico"><use href="#i-menu"/></svg></button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu" hidden>
       <a href="/#services">Services</a>
+      <a href="/#how">How It Works</a>
       <a href="/#areas">Service Areas</a>
       <a href="/#about">About</a>
       <a href="/#reviews">Reviews</a>
       <a href="/#faq">FAQ</a>
-      <a href="/#contact">Contact</a>
-      <a class="nav-phone" href="tel:9493913041">Call Now</a>
-    </nav>
-  </header>
+      <a class="btn btn-primary" href="/#contact">Request Care Info</a>
+    </div>
+  </div>
+</header>
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/#services">Services</a> &rsaquo; Respite Care</nav></div>
 
-  <!-- Breadcrumb -->
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="/">Home</a> &rsaquo; <a href="/#services">Services</a> &rsaquo; Respite Care
-  </nav>
-
-  <main>
+<main class="sub">
 
     <!-- Hero -->
-    <section class="hero" aria-label="Respite care in South Orange County">
-      <div class="hero-content">
-        <span class="eyebrow">Non-Medical Respite Care in South Orange County, CA</span>
+    <section class="sub-hero" aria-label="Respite care in South Orange County">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="badge"><i><svg class="ico"><use href="#i-check"/></svg></i>Non-Medical Respite Care in South Orange County, CA</p>
         <h1>Respite Care: A Break for Family Caregivers</h1>
-        <p>
-          Caring for a parent or spouse is a labor of love, and everyone needs time to rest.
-          Ever Kind Home Care sends a caregiver to your loved one's home so you can take a few hours,
-          a day or a trip, knowing they have company and help.
-        </p>
-        <div class="button-row">
-          <a class="button" href="tel:9493913041">Call for a Free Consultation</a>
-          <a class="button secondary" href="#care-form">Request Care Info</a>
-        </div>
-        <div class="trust-line">
-          ✓ California Licensed HCO #304700537 &nbsp;&nbsp; ✓ Non-medical in-home care &nbsp;&nbsp; ✓ Serving South Orange County
-        </div>
+        <p class="lede">Caring for a parent or spouse is a labor of love, and everyone needs time to rest. Ever Kind Home Care sends a caregiver to your loved one's home so you can take a few hours, a day or a trip, knowing they have company and help.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="tel:9493913041"><svg class="ico"><use href="#i-phone"/></svg>Call for a Free Consultation</a>
+          <a class="btn btn-ghost" href="#care-form">Request Care Info</a></div>
+        <div class="trust-line"><span><svg class="ico"><use href="#i-check"/></svg>California Licensed HCO #304700537</span><span><svg class="ico"><use href="#i-check"/></svg>Non-medical in-home care</span><span><svg class="ico"><use href="#i-check"/></svg>Serving South Orange County</span></div>
       </div>
-    </section>
+      <div class="hero-art">
+        <img class="hero-photo" src="/hero-companion.jpg" alt="Ever Kind caregiver sitting with a smiling senior woman on her living room sofa" width="1024" height="1024" fetchpriority="high">
+        <div class="float f1"><span class="dot"><svg class="ico"><use href="#i-shield"/></svg></span><div><b>Bonded &amp; insured</b><span>HCO License #304700537</span></div></div>
+      </div>
+    </div>
+  </section>
 
     <!-- Intro -->
     <section class="white">
@@ -561,8 +645,8 @@
           on a short, free phone consultation, with no obligation.
         </p>
         <div class="button-row" style="justify-content:center;">
-          <a class="button secondary" href="tel:9493913041">Call (949) 391-3041</a>
-          <a class="button" href="#care-form">Request Care Info</a>
+          <a class="btn btn-ghost" href="tel:9493913041">Call (949) 391-3041</a>
+          <a class="btn btn-primary" href="#care-form">Request Care Info</a>
         </div>
       </div>
     </section>
@@ -610,7 +694,7 @@
           <p><strong>Service Area:</strong> South Orange County, CA</p>
           <p><strong>California HCO License #304700537</strong></p>
           <br />
-          <a class="button" href="tel:9493913041" style="color: white;">Call Now: (949) 391-3041</a>
+          <a class="btn btn-primary" href="tel:9493913041">Call Now: (949) 391-3041</a>
         </div>
 
         <div class="contact-box" id="care-form">
@@ -639,14 +723,14 @@
               <textarea id="message" name="message" placeholder="When do you need a break, and what help does your loved one need?" required></textarea>
             </div>
             <input type="hidden" name="_subject" value="New Lead — Respite Care Page" />
-            <button class="button" type="submit">Send Request</button>
+            <button class="btn btn-primary" type="submit">Send Request</button>
           </form>
         </div>
       </div>
     </section>
 
     <!-- Also Serves -->
-    <section class="also-serves">
+    <section class="also-serves white">
       <h2>Also Serving These Orange County Communities</h2>
       <p style="color: var(--muted);">Ever Kind Home Care provides non-medical home care across Orange County.</p>
       <div class="city-links">
@@ -665,17 +749,52 @@
 
   </main>
 
-  <footer>
-    <p>© 2026 Ever Kind Home Care. All rights reserved. &middot; <a href="/privacy.html">Privacy Policy</a></p>
-    <p>
-      <a href="tel:9493913041">(949) 391-3041</a> |
-      <a href="mailto:admin@everkindhc.com">admin@everkindhc.com</a>
-    </p>
-    <p class="small-note" style="color:#cbd5e1;">Non-medical home care in South Orange County, California.</p>
-    <p class="small-note" style="color:#cbd5e1;">California Licensed Home Care Organization #304700537</p>
-  </footer>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="/" aria-label="Ever Kind Home Care, back to top">
+          <img src="/ek-icon.png" alt="" width="62" height="44">
+          <span class="brand-text"><b>Ever Kind</b><small>HOME CARE</small></span>
+        </a>
+        <p class="tagline">Compassionate care. Trusted support. Always home.</p>
+        <p>Non-medical home care services in Orange County, California.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul><li><a href="/companion-care.html">Companion Care</a></li><li><a href="/personal-care.html">Personal Care</a></li><li><a href="/#services">Meal Preparation</a></li><li><a href="/respite-care.html">Respite Care</a></li><li><a href="/help-after-hospital-stay.html">Help After a Hospital Stay</a></li><li><a href="/home-care-vs-home-health.html">Home Care vs. Home Health</a></li></ul>
+      </div>
+      <div>
+        <h4>Areas we serve</h4>
+        <ul><li><a href="/mission-viejo-home-care.html">Home care in Mission Viejo</a></li><li><a href="/lake-forest-home-care.html">Home care in Lake Forest</a></li><li><a href="/rancho-santa-margarita-home-care.html">Home care in Rancho Santa Margarita</a></li><li><a href="/irvine-home-care.html">Home care in Irvine</a></li><li><a href="/laguna-niguel-home-care.html">Home care in Laguna Niguel</a></li><li><a href="/aliso-viejo-home-care.html">Home care in Aliso Viejo</a></li><li><a href="/dana-point-home-care.html">Home care in Dana Point</a></li><li><a href="/san-juan-capistrano-home-care.html">Home care in San Juan Capistrano</a></li><li><a href="/laguna-woods-home-care.html">Home care in Laguna Woods</a></li><li><a href="/laguna-hills-home-care.html">Home care in Laguna Hills</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="tel:9493913041">(949) 391-3041</a></li><li><a href="mailto:admin@everkindhc.com">admin@everkindhc.com</a></li><li><a href="/#areas">Service areas</a></li><li><a href="/#faq">FAQ</a></li></ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Ever Kind Home Care. All rights reserved.</span><span>California Licensed Home Care Organization #304700537 &middot; <a href="/privacy.html">Privacy Policy</a></span></div>
+  </div>
+</footer>
 
-  <a class="mobile-sticky-call" href="tel:9493913041">Call Ever Kind Home Care</a>
+<div class="callbar">
+  <a class="btn btn-primary" href="tel:9493913041"><svg class="ico"><use href="#i-phone"/></svg>Call now</a>
+  <a class="btn btn-ghost" href="#care-form">Request info</a>
+</div>
+
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'),menu=document.getElementById('mobileMenu');
+  if(!btn||!menu)return;
+  btn.addEventListener('click',function(){
+    var open=menu.hidden; menu.hidden=!open;
+    btn.setAttribute('aria-expanded',String(open));
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    btn.querySelector('use').setAttribute('href',open?'#i-x':'#i-menu');
+  });
+  menu.addEventListener('click',function(e){ if(e.target.closest('a')){menu.hidden=true;btn.setAttribute('aria-expanded','false');btn.querySelector('use').setAttribute('href','#i-menu');} });
+})();
+</script>
 
 </body>
 </html>
