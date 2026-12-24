@@ -1,4 +1,27 @@
 /*
+ * Google Ads conversion tracking (added Dec 23, 2026).
+ * Loads the Google tag AW-18577390949 on every page and reports:
+ *   - "Click to call"     when someone taps a phone number (ekTrack('Contact'))
+ *   - "Submit lead form"  when a care request form is sent (ekTrack('Lead'))
+ * No personal details are sent to Google.
+ */
+(function () {
+  var AW_ID = 'AW-18577390949';
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { dataLayer.push(arguments); };
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + AW_ID;
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  gtag('config', AW_ID);
+  window.ekGoogleConversion = function (eventName) {
+    var label = { Contact: 'ynB2CJCMxdMdEOX6sZpF', Lead: 'Tqq0CJOMxdMdEOX6sZpF' }[eventName];
+    if (label) gtag('event', 'conversion', { send_to: AW_ID + '/' + label, value: 1.0, currency: 'USD', transport_type: 'beacon' });
+  };
+})();
+
+/*
  * Ever Kind Home Care — Meta Pixel + Conversions API (browser side)
  *
  * Setup: paste your Pixel ID below. Once the Conversions API worker is
@@ -21,7 +44,7 @@
   var PIXEL_ID = '2945933582410765';
   var CAPI_ENDPOINT = '';   // e.g. 'https://ek-meta-capi.YOUR-ACCOUNT.workers.dev'
 
-  if (!PIXEL_ID) { window.ekTrack = function () {}; return; }
+  if (!PIXEL_ID) { window.ekTrack = function (n) { if (window.ekGoogleConversion) window.ekGoogleConversion(n); }; return; }
 
   // ---- Meta Pixel base code ----
   !function (f, b, e, v, n, t, s) {
@@ -92,6 +115,7 @@
   // Public: ekTrack('Lead', {email, phone, city})
   window.ekTrack = function (eventName, info) {
     info = info || {};
+    if (window.ekGoogleConversion) window.ekGoogleConversion(eventName);
     var eventId = newId();
     fbq('track', eventName, {}, { eventID: eventId });
     Promise.all([
